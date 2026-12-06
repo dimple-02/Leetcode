@@ -153,6 +153,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/dimple-02/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/dimple-02/Leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/dimple-02/Leetcode/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/dimple-02/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
 |  |
 | ------- |
@@ -312,6 +313,7 @@
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/dimple-02/Leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/dimple-02/Leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/dimple-02/Leetcode/tree/master/2022-convert-1d-array-into-2d-array) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/dimple-02/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Linked List
 |  |
 | ------- |
@@ -1015,4 +1017,5 @@
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/dimple-02/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/dimple-02/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
