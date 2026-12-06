@@ -15,6 +15,7 @@ class Solution {
         for(int i=0;i<n;i++){
             ans[i]=adj.get(i).size();
         }
+        System.gc();
         return ans;
     }
 }
