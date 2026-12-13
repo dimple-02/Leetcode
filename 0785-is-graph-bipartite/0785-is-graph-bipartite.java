@@ -1,26 +1,26 @@
 class Solution {
     public boolean isBipartite(int[][] graph) {
-        int[] visited = new int[graph.length];
-        Arrays.fill(visited,-1);
-        Queue<Integer> q = new LinkedList<>();
+        int[] color = new int[graph.length];
+        Arrays.fill(color,-1);
         
         for(int i =0;i< graph.length;i++){
-            if(visited[i]==-1)
-            {q.add(i);
-            visited[i]=0;}
-            while(!q.isEmpty()){   
-                int node =q.poll();
-                for(int neigh : graph[node]){
-                    if(visited[neigh]==-1){
-                        visited[neigh]=1-visited[node];
-                        q.add(neigh);
-                    }
-                    else if(visited[neigh]==visited[node]){
-                        return false;
-                    }
-                }
+            if(color[i]==-1){
+                if(!dfs(color,i,graph,-1)) return false;
             }
         }
-            return true;
+        return true;
+    }
+    boolean dfs(int[] color, int node, int[][] graph, int parent){
+        if(parent!=-1)color[node]=1-color[parent];
+        else color[node]=0;
+        for(int neigh : graph[node]){
+            if(color[neigh]==-1){
+                if(!dfs(color,neigh,graph,node)) return false;
+            }
+            else if(color[neigh]==color[node]){
+                return false;
+            }
+        }
+        return true;
     }
 }
